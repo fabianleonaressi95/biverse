@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Biverse — PSU/Anti-Twin research archive"
+authors:
+  - family-names: Naressi
+    given-names: Fabian Leo
+type: software
+repository-code: https://github.com/fabianleonaressi95/biverse
+license: MIT
+version: 0.1.0
