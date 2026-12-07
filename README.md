@@ -3,6 +3,9 @@ We demonstrate that Planck Spherical Units and their Anti-Twin give a formal pro
 
 ## Bundles
 
+**Scientific-status and provenance index:** the canonical [PSU–Anti-Twin master register](https://github.com/fabianleonaressi95/theorem/blob/main/research/PSU_MASTER_REGISTER_2026-12-07.md) and [recovery backlog](https://github.com/fabianleonaressi95/theorem/blob/main/research/PSU_RECOVERY_BACKLOG_2026-12-07.md) track which claims are proved, finite-audited, conditional, conjectural, negative or open. Archive filenames and manuscript claims are not proof certificates; use the register before citing a physical or Yang–Mills conclusion.
+
+
 `bundles/` contains archived research packages on Planck Spherical Units
 (PSU), the Anti-Twin framework, QLG, intertwiner reconstructions, audit
 reports, and related geometric/quantum-field analyses.
